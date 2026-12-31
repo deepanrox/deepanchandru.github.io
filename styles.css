@@ -3075,40 +3075,6 @@ body::after {
     border-left: 2px solid rgba(103, 232, 249, 0.25);
 }
 
-.hero-metrics {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.55rem;
-    max-width: 590px;
-    margin-top: 1.8rem;
-}
-
-.hero-metric {
-    min-width: 0;
-    padding: 0.7rem 0.75rem;
-    border-top: 1px solid rgba(148, 183, 199, 0.16);
-    background: linear-gradient(180deg, rgba(103, 232, 249, 0.035), transparent);
-}
-
-.metric-label {
-    display: block;
-    margin-bottom: 0.28rem;
-    color: var(--text-muted);
-    font: 600 0.58rem/1.2 'Courier New', monospace;
-    letter-spacing: 0.12em;
-}
-
-.hero-metric strong {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    min-height: 1.25rem;
-    color: #bcd0db;
-    font: 600 0.66rem/1.25 'Courier New', monospace;
-    letter-spacing: 0.03em;
-    white-space: nowrap;
-}
-
 .profile-card {
     position: relative;
 }
@@ -3329,26 +3295,6 @@ body::after {
 }
 
 @media (max-width: 768px) {
-    .hero-metrics {
-        grid-template-columns: 1fr;
-        max-width: 320px;
-    }
-
-    .hero-metric {
-        display: grid;
-        grid-template-columns: 112px 1fr;
-        align-items: center;
-        padding: 0.58rem 0.65rem;
-    }
-
-    .metric-label {
-        margin-bottom: 0;
-    }
-
-    .hero-metric strong {
-        white-space: normal;
-    }
-
     .profile-placeholder::after {
         top: 14px;
         left: 14px;
