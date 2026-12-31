@@ -609,4 +609,27 @@ function autoUpdateResume() {
 
 // Make functions globally available for easy use
 window.updateResumeFile = updateResumeFile;
+
+// Keep the navigation indicator aligned with the visible section.
+const navigationLinks = document.querySelectorAll('.nav-link');
+const trackedSections = document.querySelectorAll('section[id]');
+
+if ('IntersectionObserver' in window && navigationLinks.length && trackedSections.length) {
+    const navigationObserver = new IntersectionObserver((entries) => {
+        const visible = entries
+            .filter((entry) => entry.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+        if (!visible) return;
+
+        navigationLinks.forEach((link) => {
+            link.classList.toggle('active', link.getAttribute('href') === `#${visible.target.id}`);
+        });
+    }, {
+        threshold: [0.25, 0.45, 0.65],
+        rootMargin: '-18% 0px -55% 0px'
+    });
+
+    trackedSections.forEach((section) => navigationObserver.observe(section));
+}
 window.autoUpdateResume = autoUpdateResume; 
