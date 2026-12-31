@@ -36,7 +36,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     
     <!-- Preload critical resources -->
-    <link rel="preload" href="DSC_6607.jpg" as="image" type="image/jpeg">
     <link rel="preload" href="styles.css" as="style">
     <link rel="preload" href="script.js" as="script">
 </head>
@@ -84,7 +83,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <span class="logo-text">Portfolio</span>
+                <span class="logo-text">DC<span class="logo-divider"> / </span>SECURITY</span>
             </div>
             <ul class="nav-menu">
                 <li class="nav-item">
@@ -119,6 +118,7 @@
         <div class="hero-container">
             <div class="hero-content">
                 <div class="hero-text">
+                    <p class="hero-kicker"><span class="status-indicator"></span> SECURITY OPERATIONS <span aria-hidden="true">/</span> THREAT DEFENSE</p>
                     <h1 class="hero-title">
                         Hi, I'm <span class="highlight">Deepan Chandru</span>
                     </h1>
@@ -135,9 +135,10 @@
                 <div class="hero-image">
                     <div class="profile-card">
                         <div class="profile-image">
-                            <img src="DSC_6607.jpg" alt="Deepan Chandru" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                            <div class="profile-placeholder">
-                                <i class="fas fa-user"></i>
+                            <div class="profile-placeholder" role="img" aria-label="Deepan Chandru profile placeholder">
+                                <span class="fallback-monogram">DC</span>
+                                <span class="fallback-label">BLUE TEAM</span>
+                                <span class="fallback-status"><span class="status-indicator"></span> DEFENDING</span>
                             </div>
                         </div>
                     </div>
